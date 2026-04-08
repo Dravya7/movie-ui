@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Movie Genre Predictor</title>
+    <meta name="description" content="Enter a movie plot and our AI will predict its genre instantly.">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="card">
+            <h1>Genre Predictor</h1>
+            <p class="subtitle">Enter a movie plot and our AI will uncover its cinematic genre.</p>
+
+            <textarea id="plotInput"
+                placeholder="e.g. In a post-apocalyptic wasteland, a drifter helps a community defend their fuel extraction facility from a ruthless motorcycle gang..."></textarea>
+
+            <button id="predictBtn">Predict Genre</button>
+
+            <div id="resultCard" class="result-card hidden">
+                <p>Predicted Genre: <span id="genreResult"></span></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
